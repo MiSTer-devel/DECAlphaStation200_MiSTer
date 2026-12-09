@@ -58,6 +58,9 @@ machine's CMOS: which console starts (SRM or ARC) and whether SRM uses the graph
 Give each OS its own file and pick it under Advanced > NVRAM image before starting that OS. Changes are saved to
 the SD card a few seconds after the firmware makes them.
 
+The first start with a blank file prints "ISA table corrupt" and "TIMER_TPS environment variable invalid": SRM is
+filling in its defaults. Type `init` at the `>>>` prompt to use them.
+
 - OpenVMS, Tru64, NetBSD, FreeBSD: SRM, a copy of `AS200.nvr`.
 - Windows NT and Windows 2000: ARC. Start from a copy of `AS200.nvr`, then at the SRM prompt type
   `set os_type nt` and Apply and reset: the machine starts ARC from then on. ARC's "Switch to OpenVMS or Digital
