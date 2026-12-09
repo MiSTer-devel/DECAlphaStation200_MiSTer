@@ -2,6 +2,9 @@
 # everything generated from it. Distributed separately as a zip of scratch/ - see scratch/README.md.
 scratch/
 
+# DEC's firmware: not distributed here
+*.rom
+
 # Local build output
 build/
 *.o

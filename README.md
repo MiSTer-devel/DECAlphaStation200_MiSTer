@@ -16,20 +16,25 @@ firmware (the SRM and ARC consoles) and the operating systems of its day.
 
 ## Downloads
 
-Everything is in `releases/`:
+In `releases/`:
 
 | File | What it is |
 |---|---|
 | `DECAlphaStation200_<date>.rbf` | the core. Use the newest one |
-| `boot0.rom` | the 1 MB flash: SRM V7.0-9 and ARC 4.58, DEC's firmware |
-| `boot1.rom` | the DROM V1.7 (power-up tests and the flash loader) |
 | `AS200.nvr` | a blank NVRAM file to start from |
+
+The core also needs DEC's firmware, which is not included here:
+
+| File | What it is |
+|---|---|
+| `boot0.rom` | the 1 MB flash: SRM V7.0-9 and ARC 4.58 |
+| `boot1.rom` | the 64 KB DROM V1.7 (power-up tests and the flash loader) |
 
 ## Setting up
 
 1. Copy the core to `_Unstable/` (or `_Computer/`) on the SD card and rename it `DECAlphaStation200.rbf`.
    Main's support for the core goes by that name.
-2. Copy `boot0.rom` and `boot1.rom` to `games/DECAlphaStation200/`.
+2. Copy your `boot0.rom` and `boot1.rom` to `games/DECAlphaStation200/`.
 3. Put disk images, CD images, diskettes and NVRAM files in `games/DECAlphaStation200/`.
 4. Set Memory to 128 MB (needs a 128 MB SDRAM module; 32 and 64 MB work too).
 
@@ -175,5 +180,5 @@ settings. `scratch/` (not in git) holds the manuals, ROM dumps and OS media used
 
 ## License
 
-The OPL3 is Greg Taylor's opl3_fpga, LGPL v3. The rest of the core is GPL v2 (`LICENSE`). The firmware in
-`boot0.rom` and `boot1.rom` is DEC's.
+The OPL3 is Greg Taylor's opl3_fpga, LGPL v3. The rest of the core is GPL v2 (`LICENSE`). DEC's firmware
+(`boot0.rom` and `boot1.rom`) is not part of this repository.
